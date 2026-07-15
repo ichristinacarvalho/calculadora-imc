@@ -1,0 +1,161 @@
+/*RESET*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*GERAIS*/
+body {
+    background: #f8fafc;
+    color: #334155;
+}
+
+h1 {
+    color: #1e3a8a;
+    font-size: 38px;
+    text-align: center;
+}
+
+h2 {
+    color: #2563eb;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+
+    transition: .3s;
+}
+
+a:hover {
+    background: #1d4ed8;
+}
+
+ul,
+li {
+    list-style-position: inside;
+    padding-bottom: 10px;
+}
+
+p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/*HEADER*/
+header {
+    background: #e0f2fe;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+header P {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 2.6;
+    ;
+}
+
+/*MAIN*/
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    padding: 60px 20px;
+}
+
+section:not(:last-child) {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#calculadora {
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/*TABLE*/
+table {
+    margin: 0 auto;
+    width: 80%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+
+    padding: 15px;
+
+    border-bottom: 1px solid #ddd;
+
+}
+
+/*RESULTADO*/
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #CBD5E1;
+}
+
+/*BUTTON*/
+button {
+    background: #2563EB;
+    color: white;
+
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #1D4ED8;
+}
+
+/*INPUTS*/
+input {
+
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+/*LABELS*/
+label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/*FOOTER*/
+footer {
+    background: #e0f2fe;
+    text-align: center;
+    padding: 20px 20px;
+    font-size: 12px;
+}

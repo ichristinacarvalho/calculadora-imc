@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" href="icon.png">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Calculadora de IMC</title>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Calculadora de IMC</h1>
+        <p>Descubra seu Índice de Massa Corporal de forma rápida. Insira seu peso e altura para calcular seu IMC e
+            entender em qual faixa de classificação você se encontra.</p>
+
+        <a href="#calculadora">Calcular meu IMC</a>
+    </header>
+
+    <div class="container">
+
+        <main>
+
+            <section>
+                <h2>O que é IMC?</h2>
+
+                <p>O <strong>Índice de Massa Corporal (IMC)</strong> é uma medida utilizada para avaliar se o peso de
+                    uma
+                    pessoa está adequado em relação à sua altura. <br> O cálculo é simples e serve como um indicador
+                    inicial
+                    para identificar possíveis situações de baixo peso, sobrepeso ou obesidade.</p>
+                <p>Embora seja bastante utilizado por profissionais de saúde, o IMC não considera fatores como
+                    quantidade
+                    de massa muscular, idade ou composição corporal. Por isso, ele deve ser utilizado apenas como uma
+                    referência.</p>
+            </section>
+
+            <section>
+                <h2>Como é feito o cálculo?</h2>
+
+                <p>O cálculo é realizado utilizando a seguinte fórmula:</p>
+
+                <p><strong>IMC = Peso / (Altura × Altura)</strong></p>
+
+                <p>Exemplo:</p>
+
+                <ul>
+                    <li>Peso: 70 kg</li>
+                    <li>Altura: 1,75 m</li>
+                </ul>
+
+                <p>IMC = 70 / (1,75 × 1,75)</p>
+
+                <p>Resultado: 22,86</p>
+            </section>
+
+            <section id="calculadora">
+                <h2>Calculadora</h2>
+                <form>
+
+                    <label for="peso">Peso (kg):</label>
+                    <input id="peso" type="number" required placeholder="Ex: 50">
+
+                    <label for="altura">Altura (m):</label>
+                    <input id="altura" type="number" required placeholder="Ex:1,70">
+
+                    <button id="calcular" type="button" onclick="calcularImc()">Calcular</button>
+                </form>
+            </section>
+
+            <section>
+                <h2>Resultado</h2>
+
+                <p id="resultado"></p>
+                <p id="classificacao"></p>
+            </section>
+
+            <section>
+
+                <h2>Tabela de classificação</h2>
+
+                <table>
+                    <tr>
+                        <th>IMC</th>
+                        <th>Classificação</th>
+                    </tr>
+
+                    <tr>
+                        <td>Menor que 18,5</td>
+                        <td>Abaixo do peso</td>
+                    </tr>
+
+                    <tr>
+                        <td>18,5 a 24,9</td>
+                        <td>Peso normal</td>
+                    </tr>
+
+                    <tr>
+                        <td>25 a 29,9</td>
+                        <td>Sobrepeso</td>
+                    </tr>
+
+                    <tr>
+                        <td>30 a 34,9</td>
+                        <td>Obesidade Grau I</td>
+                    </tr>
+
+                    <tr>
+                        <td>35 a 39,9</td>
+                        <td>Obesidade Grau II</td>
+                    </tr>
+
+                    <tr>
+                        <td>Acima de 40</td>
+                        <td>Obesidade Grau III</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section>
+
+                <h2>Importante</h2>
+
+                <p> <strong>Atenção:</strong> O resultado do IMC é apenas uma estimativa e não substitui uma avaliação
+                    realizada por um profissional de saúde. Caso tenha dúvidas sobre seu peso ou sua saúde, procure
+                    orientação médica ou nutricional.</p>
+            </section>
+
+        </main>
+
+    </div>
+
+    <footer>
+        <p>Projeto de estudo utilizando HTML, CSS e JavaScript</p>
+        <p>Desenvolvido por Isabella Christina</p>
+    </footer>
+
+    <script src="calculadora.js"></script>
+
+</body>
+
+</html>
